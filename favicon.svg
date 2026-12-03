@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2220"/>
+      <stop offset="100%" stop-color="#0f1211"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c64d36"/>
+      <stop offset="100%" stop-color="#8b2c1d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe09c"/>
+      <stop offset="100%" stop-color="#d49a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="url(#gold)" stroke-width="4" opacity="0.45"/>
+  <!-- 經緯地球儀外環 -->
+  <circle cx="256" cy="246" r="156" fill="#13222b" stroke="url(#gold)" stroke-width="6"/>
+  <ellipse cx="256" cy="246" rx="92" ry="156" fill="none" stroke="#7fb89a" stroke-width="3" opacity="0.48"/>
+  <ellipse cx="256" cy="246" rx="156" ry="58" fill="none" stroke="#7fb89a" stroke-width="3" opacity="0.48"/>
+  <line x1="100" y1="246" x2="412" y2="246" stroke="#f2bc64" stroke-width="3" stroke-dasharray="8 6" opacity="0.65"/>
+  <path d="M84 188 A 182 182 0 0 1 398 360" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <!-- 中央朱紅印記 -->
+  <g transform="translate(256,238) rotate(-4)">
+    <rect x="-78" y="-78" width="156" height="156" rx="22" fill="url(#seal)" stroke="#f8e3c4" stroke-width="4"/>
+    <text x="0" y="-8" text-anchor="middle" fill="#fff2dc" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="56" font-weight="900">1942</text>
+    <text x="0" y="52" text-anchor="middle" fill="#ffe09c" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="40" font-weight="900">飢餓路</text>
+  </g>
+  <!-- 底部金色麥穗與燈火 -->
+  <path d="M168 432 Q256 458 344 432" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="256" cy="436" r="10" fill="#ffe09c"/>
+</svg>
